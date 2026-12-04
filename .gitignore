@@ -1,2 +1,11 @@
 scores.jsonl
 svr.joblib
+__pycache__/
+data/cache/
+data/build/
+runs/
+models/
+paper/*
+!paper/paper.pdf
+logs/
+.DS_Store
